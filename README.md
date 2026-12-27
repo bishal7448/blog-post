@@ -1,4 +1,6 @@
-# 📝 Blog Post
+# 📝 BlogNest
+
+**Website:** [bishal7448.github.io/blog-post/](https://bishal7448.github.io/blog-post/)
 
 A modern, full-featured blogging platform built with **React** and **Appwrite**. Create, edit, and share articles with a rich text editor, image uploads, and user authentication — all wrapped in a beautiful, responsive UI.
 
@@ -94,7 +96,7 @@ blog-post/
 1. **Clone the repository**
 
    ```bash
-   git clone https://github.com/your-username/blog-post.git
+   git clone https://github.com/bishal7448/blog-post.git
    cd blog-post
    ```
 
@@ -164,4 +166,4 @@ Contributions are welcome! Feel free to open issues or submit pull requests.
 
 ## 📄 License
 
-This project is open source and available under the [MIT License](LICENSE).
+This project is open source and available under the MIT License.

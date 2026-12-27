@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>BlogNest</title><meta name="description" content="A blogging platform with accounts, a rich text editor and image uploads, built with React and Appwrite.">
+<meta property="og:title" content="BlogNest"><meta property="og:description" content="A blogging platform with accounts, a rich text editor and image uploads, built with React and Appwrite."><meta property="og:type" content="website"><meta property="og:url" content="https://bishal7448.github.io/blog-post/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23c2184b'/%3E%3Ccircle cx='16' cy='16' r='7' fill='%23ffd9e4'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:wght@400;600;700;800&display=swap">
+<style>:root{--a:#c2184b;--ai:#fff;--b:#ffd9e4;--bi:#5a0a22;--ink:#2b0f18;--tint:#fdf1f5;--f:"Newsreader"}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth}
+body{margin:0;background:#fff;color:var(--ink);font:17px/1.6 var(--f),system-ui,sans-serif;overflow-x:clip}
+.w{max-width:1160px;margin:0 auto;padding:0 22px}
+.hero{background:var(--a);color:var(--ai);padding:26px 0 60px}
+nav{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;font-weight:600}
+nav a{color:inherit;padding:10px 0}nav div{display:flex;gap:22px}
+.top{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:48px;align-items:center;margin-top:36px}
+h1{font-size:clamp(36px,5vw,54px);line-height:1.05;margin:0 0 18px;font-weight:800;text-wrap:balance}
+.top>div:first-child>p{font-size:19px;max-width:34em;margin:0 0 26px}
+.btn{display:inline-block;background:var(--b);color:var(--bi);border:0;border-radius:8px;padding:12px 20px;min-height:46px;font:700 16px var(--f),sans-serif;text-decoration:none;cursor:pointer}
+.btn.o{background:none;color:inherit;box-shadow:inset 0 0 0 2px currentColor}
+.fig{background:#fff;color:var(--ink);border-radius:14px;padding:22px}
+section{padding:64px 0}section.t{background:var(--tint)}
+h2{font-size:clamp(28px,3.4vw,38px);line-height:1.1;margin:0 0 26px;font-weight:800;text-wrap:balance}
+h3{font-size:19px;margin:0 0 6px;line-height:1.25}
+.g{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(250px,100%),1fr));gap:30px 36px}.g p{margin:0}
+ol.g{list-style:none;padding:0;margin:0;counter-reset:s}ol.g li{border-top:4px solid var(--a);padding-top:14px}
+table{border-collapse:collapse;width:100%;font-size:16px}th,td{text-align:left;padding:11px 14px 11px 0;border-bottom:1px solid #0002;vertical-align:top}
+.scroll{overflow-x:auto}
+pre{background:var(--ink);color:#fff;border-radius:10px;padding:18px 20px;overflow-x:auto;font:15px/1.7 ui-monospace,Consolas,monospace;margin:0}
+code{font-family:ui-monospace,Consolas,monospace;font-size:.92em;overflow-wrap:anywhere}
+label{font-weight:600;display:block;font-size:15px}input,textarea,select{font:16px var(--f),sans-serif;width:100%;padding:10px 12px;border:1.5px solid #0004;border-radius:8px;background:#fff;color:inherit}input[type=range]{padding:0;height:32px;accent-color:var(--a)}
+:focus-visible{outline:3px solid var(--b);outline-offset:2px}
+.note{font-size:15px;opacity:.8;margin:14px 0 0}
+footer{background:var(--ink);color:#fff;padding:36px 0}footer a{color:#fff}footer .w{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+@media(max-width:860px){.top{grid-template-columns:minmax(0,1fr);gap:32px;margin-top:22px}section{padding:46px 0}.fig{padding:16px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+.ed{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(240px,100%),1fr));gap:22px}.ed label{margin:10px 0 4px}#card{border-radius:12px;overflow:hidden;background:#fdf1f5;align-self:start}#card svg{display:block;width:100%}#card div{padding:16px 18px 20px}#card h3{font-size:25px;line-height:1.15;overflow-wrap:anywhere}#card p{margin:8px 0;overflow-wrap:anywhere}#card small{font-size:15px;color:#7a3a4e;overflow-wrap:anywhere}#card.off{opacity:.55}</style></head><body>
+<header class="hero"><div class="w"><nav><span>BlogNest</span><div><a href="https://github.com/bishal7448/blog-post">GitHub</a></div></nav>
+<div class="top"><div><h1>Write it, dress it up, put it online</h1><p>BlogNest is a blogging app with accounts, a rich text editor and image uploads. React runs the front end and Appwrite looks after users, posts and files.</p><a class="btn" href="https://github.com/bishal7448/blog-post">View the code</a></div><div class="fig"><div class="ed"><div><label for="ti">Title</label><input id="ti" value="Why I still write by hand"><label for="bo">First lines</label><textarea id="bo" rows="4">Typing is fast. That is exactly the problem.</textarea><label for="st">Status</label><select id="st"><option value="active">Active</option><option value="inactive">Inactive</option></select></div><article id="card"></article></div><p class="note">A preview of the idea with sample text. Nothing is saved.</p></div></div></div></header>
+<main><section class=""><div class="w"><h2>What you can do with it</h2><div class="g"><div><h3>Sign up and log in</h3><p>Email and password accounts through Appwrite Auth. Pages for writing are only open to signed-in users.</p></div><div><h3>Write with formatting</h3><p>TinyMCE gives a full editor, and React Hook Form keeps the title, slug and content together.</p></div><div><h3>Add a cover image</h3><p>Images are uploaded to Appwrite Storage and shown on the post card.</p></div><div><h3>Edit, hide or delete</h3><p>Authors can change their posts, switch them between active and inactive, or remove them.</p></div></div></div></section><section class="t"><div class="w"><h2>Set up your own copy</h2><p>You need Node.js 18 or later, an Appwrite project with Auth, a database and a storage bucket, and a TinyMCE key.</p><pre>git clone https://github.com/bishal7448/blog-post.git
+cd blog-post
+npm install
+# create .env with the VITE_APPWRITE_* and VITE_TINYMCE_API_KEY values
+npm run dev</pre><p class="note">The <a href="https://github.com/bishal7448/blog-post#readme">README</a> lists every variable. The app needs your own Appwrite project, so this page is an introduction and not the live app.</p></div></section><section class=""><div class="w"><h2>Under the hood</h2><div class="scroll"><table><thead><tr><th>Job</th><th>Tool</th></tr></thead><tbody><tr><td>Interface</td><td>React 19, Vite 7, Tailwind CSS 3</td></tr><tr><td>State and routes</td><td>Redux Toolkit, React Router 7</td></tr><tr><td>Accounts, posts and files</td><td>Appwrite Auth, Databases and Storage</td></tr><tr><td>Editor and forms</td><td>TinyMCE, React Hook Form</td></tr><tr><td>Hosting setup</td><td>Vercel rewrites for client-side routes</td></tr></tbody></table></div></div></section></main>
+<footer><div class="w"><span>Built by <a href="https://github.com/bishal7448">Bishal Saha</a></span><a href="https://github.com/bishal7448/blog-post">github.com/bishal7448/blog-post</a></div></footer>
+<script>{const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)],esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const go=()=>{const t=$('#ti').value.trim()||'Untitled',slug=t.toLowerCase().replace(/[^a-z\d\s]+/g,'').trim().replace(/\s+/g,'-'),off=$('#st').value!=='active';$('#card').className=off?'off':'';$('#card').innerHTML=`<svg viewBox="0 0 320 170" aria-hidden="true"><rect width="320" height="170" fill="#ffb3c9"/><circle cx="250" cy="52" r="28" fill="#fff3c4"/><path d="M0 170V120Q80 70 160 115T320 95V170Z" fill="#c2184b"/><path d="M92 142 168 52l16 13-76 90-22 8z" fill="#2b0f18"/><path d="m168 52 10-12 16 13-10 12z" fill="#ffd9e4"/></svg><div><h3>${esc(t)}</h3><p>${esc($('#bo').value)}</p><small>${off?'Hidden from readers':'/post/'+esc(slug)}</small></div>`};
+['ti','bo','st'].forEach(i=>$('#'+i).addEventListener('input',go));go();
+}</script></body></html>
