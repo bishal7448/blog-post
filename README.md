@@ -1,13 +1,13 @@
 # 📝 BlogNest
 
-**Website:** [bishal7448.github.io/blog-post/](https://bishal7448.github.io/blog-post/)
+**Website:** [bishal7448.github.io/blog-post](https://bishal7448.github.io/blog-post)
 
 A modern, full-featured blogging platform built with **React** and **Appwrite**. Create, edit, and share articles with a rich text editor, image uploads, and user authentication — all wrapped in a beautiful, responsive UI.
 
-![React](https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-7-646CFF?logo=vite&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-3-06B6D4?logo=tailwindcss&logoColor=white)
-![Appwrite](https://img.shields.io/badge/Appwrite-Cloud-FD366E?logo=appwrite&logoColor=white)
+![React](.github/badges/react-19.svg)
+![Vite](.github/badges/vite-7.svg)
+![TailwindCSS](.github/badges/tailwind-css-3.svg)
+![Appwrite](.github/badges/appwrite-cloud.svg)
 
 ---
 
